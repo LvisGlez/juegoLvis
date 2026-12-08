@@ -1,0 +1,25 @@
+# Generado por Unity
+/Library/
+/Temp/
+/Obj/
+/Build/
+/Builds/
+/Logs/
+/UserSettings/
+/MemoryCaptures/
+/Recordings/
+
+# Editores de código
+.vscode/
+.idea/
+.vs/
+*.csproj
+*.sln
+*.slnx
+
+# Compilados
+*.apk
+*.aab
+
+# macOS
+.DS_Store
