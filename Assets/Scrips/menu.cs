@@ -12,7 +12,12 @@ public class menu : MonoBehaviour
     // Update is called once per frame
     public void QuitGame()
     {
+#if UNITY_EDITOR
+        // en el editor Application.Quit no hace nada, por eso detenemos el modo Play
+        UnityEditor.EditorApplication.isPlaying = false;
+#else
         Application.Quit();
+#endif
     }
 
 }

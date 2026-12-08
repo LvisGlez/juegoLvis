@@ -23,3 +23,7 @@
 
 # macOS
 .DS_Store
+
+# Juego compilado
+*.app/
+*_BackUpThisFolder_ButDontShipItWithYourGame/
